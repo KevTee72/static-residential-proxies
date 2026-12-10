@@ -281,3 +281,10 @@ MIT
 ---
 
 *This is a personal documentation repo, not an official Proxy-Cheap project. Plan limits, endpoints and field names were read from the public product page, support articles and API documentation on 16 November 2026 and can change, so confirm them on the live pages before relying on them. The IPs in the examples come from documentation ranges and are placeholders. The scripts use standard proxy configuration and work with any provider that gives you a host, a port and credentials.*
+
+## Related repositories
+
+- [how-to-set-up-android-proxy-settings](https://github.com/KevTee72/how-to-set-up-android-proxy-settings): Android proxy settings for WiFi, APN, per app routing, emulator and ADB, with SOCKS5 setup, credential handling and fixes.
+- [best-mcp-servers-for-developers](https://github.com/KevTee72/best-mcp-servers-for-developers): Best MCP servers for developers: 48 maintained Model Context Protocol servers for code, browsers, data and cloud, plus configs.
+- [cool-public-apis](https://github.com/KevTee72/cool-public-apis): Cool public APIs you can call right now, free and mostly keyless, each with a live example link and a script that checks they still work.
+- [old-school-hacker-codes](https://github.com/KevTee72/old-school-hacker-codes): Old school hacker codes with sources: phreaking tones, modem AT commands, SysRq, Konami and Doom cheats, hexspeak, Jargon File.
