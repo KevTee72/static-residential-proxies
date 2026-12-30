@@ -41,7 +41,7 @@ The contrast with rotating residential traffic is what matters in practice. A ro
 
 ## The numbers that shape your code
 
-These come from the Proxy-Cheap product page and support docs, read on 16 November 2026. Check the live page before you size anything, because plan limits change.
+These come from the Proxy-Cheap product page and support docs, read on 30 December, heading into 2027. Check the live page before you size anything, because plan limits change.
 
 | | Basic | Dedicated and Premium |
 |---|---|---|
@@ -130,7 +130,7 @@ One caveat. If an account must never move, even when you grow the pool, write it
 
 ## Stay inside the connection budget
 
-A rotating gateway absorbs whatever concurrency you throw at it. A static proxy has a ceiling, and Proxy-Cheap documents it as up to 100 concurrent connections per proxy in its [thread limit article](https://support.proxy-cheap.com/hc/en-us/articles/24651225742237-How-many-concurrent-sessions-threads-can-be-used). Past the ceiling, connections drop or fail, and those failures look like target errors in your logs.
+A rotating gateway absorbs whatever concurrency you throw at it. A static proxy has a ceiling, and Proxy-Cheap's product page puts it at up to 100 concurrent connections per proxy. The dashboard shows the current limit for each one, as its [thread limit article](https://support.proxy-cheap.com/hc/en-us/articles/24651225742237-How-many-concurrent-sessions-threads-can-be-used) explains. Past the ceiling, connections drop or fail, and those failures look like target errors in your logs.
 
 `StickyPool` holds one bounded semaphore per proxy, so request number 101 waits for a free slot. Two things eat the budget faster than people expect:
 
@@ -280,7 +280,7 @@ MIT
 
 ---
 
-*This is a personal documentation repo, not an official Proxy-Cheap project. Plan limits, endpoints and field names were read from the public product page, support articles and API documentation on 16 November 2026 and can change, so confirm them on the live pages before relying on them. The IPs in the examples come from documentation ranges and are placeholders. The scripts use standard proxy configuration and work with any provider that gives you a host, a port and credentials.*
+*This is a personal documentation repo, not an official Proxy-Cheap project. Plan limits, endpoints and field names were read from the public product page, support articles and API documentation on 30 December, heading into 2027, and can change, so confirm them on the live pages before relying on them. The IPs in the examples come from documentation ranges and are placeholders. The scripts use standard proxy configuration and work with any provider that gives you a host, a port and credentials.*
 
 ## Related repositories
 
